@@ -1,0 +1,31 @@
+{
+  "id": "linkbreeze",
+  "recipe": "linkbreeze-v1",
+  "version": "1.6.2.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-linkbreeze#readme",
+  "official": "https://github.com/OmniRise/LinkBreeze",
+  "platforms": [
+    "x86_64",
+    "aarch64"
+  ],
+  "category": [
+    "Utilities"
+  ],
+  "languages": {
+    "en-us": {
+      "name": "LinkBreeze",
+      "auth": "LinkBreeze contributors",
+      "descript": "Create a home page for your links and manage it from your NAS.",
+      "important": "Open port 19501 on a trusted network to set up the first administrator and link page.",
+      "release_note": "Initial TOS package for LinkBreeze 1.6.2."
+    },
+    "zh-cn": {
+      "name": "LinkBreeze",
+      "auth": "LinkBreeze 贡献者",
+      "descript": "在 NAS 上创建个人链接主页，并用管理面板编辑和发布链接。",
+      "important": "请在可信网络使用 19501 端口设置首个管理员和链接主页。",
+      "release_note": "首次发布 LinkBreeze 1.6.2 的 TOS 安装包。"
+    }
+  }
+}
